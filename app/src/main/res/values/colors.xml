@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="apple_off_white">#FFF5F5F7</color>
+    <color name="apple_dark_surface">#FF1D1D1F</color>
+    <color name="apple_muted_gray">#FFAAAAAA</color>
+    <color name="apple_blue">#FF007AFF</color>
+    <color name="apple_white">#FFFFFFFF</color>
+    <color name="black">#FF1D1D1F</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

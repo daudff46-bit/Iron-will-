@@ -1,0 +1,6 @@
+{
+  "name": "IronWill",
+  "description": "Gamified daily habit and discipline tracker with XP scoring, win streaks, tiered Penalty Lock rules, and 7-day history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
